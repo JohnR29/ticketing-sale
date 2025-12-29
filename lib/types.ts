@@ -1,0 +1,17 @@
+export type UserRole = "fan" | "producer" | "admin"
+
+export type ViewType =
+  | "login"
+  | "events"
+  | "event"
+  | "tickets"
+  | "checkout"
+  | "myticket"
+  | "wallet"
+  | "profile"
+  | "producer-dashboard"
+  | "producer-events"
+  | "producer-create"
+  | "admin-dashboard"
+  | "admin-approvals"
+  | "scanner"
